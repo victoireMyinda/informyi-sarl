@@ -1,0 +1,71 @@
+{
+  "common": {
+    "companyName": "INFORMYI Sarl",
+    "readMore": "Read more",
+    "contactUs": "Contact us",
+    "send": "Send",
+    "loading": "Loading..."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "team": "Team",
+    "partners": "Partners",
+    "media": "Media",
+    "contact": "Contact"
+  },
+  "home": {
+    "heroTitle": "INFORMYI Sarl, multisector innovation",
+    "heroSubtitle": "We support sustainable growth in agro-food, technology, transport, real estate, and finance.",
+    "heroPrimaryCta": "Explore our services",
+    "heroSecondaryCta": "Discover the company",
+    "aboutPreviewTitle": "An ambitious and responsible vision",
+    "aboutPreviewText": "INFORMYI Sarl designs robust solutions connecting economic performance with social impact.",
+    "statsTitle": "Our key figures",
+    "teamPreviewTitle": "An experienced and committed team",
+    "partnersTitle": "Our strategic partners",
+    "ctaTitle": "Let us build your next project",
+    "ctaSubtitle": "Our team is ready to support you with a tailored solution."
+  },
+  "about": {
+    "title": "About INFORMYI Sarl",
+    "story": "INFORMYI Sarl is a multisector group focused on innovation, performance, and long-term value creation.",
+    "missionTitle": "Mission",
+    "missionText": "Deliver reliable and scalable solutions that accelerate organizational transformation.",
+    "visionTitle": "Vision",
+    "visionText": "Become a pan-African benchmark for operational excellence and multisector innovation.",
+    "valuesTitle": "Values",
+    "ceoMessageTitle": "CEO Message - Victoire MYINDA",
+    "ceoMessageText": "Our priority is to turn local opportunities into sustainable success through rigorous execution."
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Integrated solutions for every strategic need."
+  },
+  "team": {
+    "title": "Our Team",
+    "subtitle": "Complementary profiles serving your ambitions."
+  },
+  "partners": {
+    "title": "Our Partners",
+    "subtitle": "A strong ecosystem to sustain growth."
+  },
+  "media": {
+    "title": "Media and Insights",
+    "subtitle": "Read our latest articles and analyses."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Let us discuss your goals and needs.",
+    "formName": "Full name",
+    "formEmail": "Email address",
+    "formMessage": "Message",
+    "formSuccess": "Your message has been sent.",
+    "formError": "Please complete all fields correctly."
+  },
+  "footer": {
+    "description": "INFORMYI Sarl supports companies with a modern, reliable, and results-driven approach.",
+    "rights": "All rights reserved."
+  }
+}
